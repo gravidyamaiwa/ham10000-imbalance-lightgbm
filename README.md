@@ -35,7 +35,7 @@ Nine scenarios are compared with LightGBM on the 28x28 RGB pixel version of HAM1
 ## Quick start
 
 ```bash
-git clone https://github.com/<your-username>/ham10000-imbalance-lightgbm.git
+git clone https://github.com/gravidyamaiwa/ham10000-imbalance-lightgbm.git
 cd ham10000-imbalance-lightgbm
 pip install -r requirements.txt
 # put hmnist_28_28_RGB.csv and HAM10000_metadata.csv in data/
