@@ -1,0 +1,8 @@
+,auc,auc
+,mean,std
+s,,
+ADASYN,0.83,0.011
+Baseline,0.841,0.014
+Class Weighting,0.842,0.015
+SMOTE,0.831,0.014
+SMOTE-ENN,0.827,0.013

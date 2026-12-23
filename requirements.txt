@@ -1,0 +1,7 @@
+numpy
+pandas
+scipy
+matplotlib
+scikit-learn==1.6.1
+imbalanced-learn==0.14.2
+lightgbm==4.6.0

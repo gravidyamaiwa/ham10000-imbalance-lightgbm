@@ -1,0 +1,31 @@
+metrik,perbandingan,d_z,g_z
+f1_macro,Class Weighting - Baseline,3.19,2.92
+f1_macro,ROS - Baseline,2.25,2.06
+f1_macro,RUS - Baseline,-1.06,-0.97
+f1_macro,SMOTE - Baseline,3.5,3.2
+f1_macro,Borderline-SMOTE - Baseline,3.22,2.95
+f1_macro,ADASYN - Baseline,2.82,2.58
+f1_macro,SMOTE-Tomek - Baseline,3.57,3.26
+f1_macro,SMOTE-ENN - Baseline,2.41,2.2
+f1_macro,ADASYN - Class Weighting,0.78,0.71
+f1_macro,ADASYN - ROS,1.17,1.07
+f1_macro,ADASYN - RUS,6.97,6.38
+f1_macro,ADASYN - SMOTE,-0.0,-0.0
+f1_macro,ADASYN - Borderline-SMOTE,0.09,0.08
+f1_macro,ADASYN - SMOTE-Tomek,-0.03,-0.02
+f1_macro,ADASYN - SMOTE-ENN,1.57,1.44
+balanced_acc,Class Weighting - Baseline,4.04,3.69
+balanced_acc,ROS - Baseline,3.34,3.06
+balanced_acc,RUS - Baseline,6.23,5.7
+balanced_acc,SMOTE - Baseline,8.06,7.36
+balanced_acc,Borderline-SMOTE - Baseline,4.33,3.96
+balanced_acc,ADASYN - Baseline,6.77,6.19
+balanced_acc,SMOTE-Tomek - Baseline,8.03,7.34
+balanced_acc,SMOTE-ENN - Baseline,13.63,12.46
+balanced_acc,ADASYN - Class Weighting,2.17,1.98
+balanced_acc,ADASYN - ROS,2.89,2.64
+balanced_acc,ADASYN - RUS,-1.39,-1.27
+balanced_acc,ADASYN - SMOTE,0.04,0.04
+balanced_acc,ADASYN - Borderline-SMOTE,0.42,0.39
+balanced_acc,ADASYN - SMOTE-Tomek,0.05,0.05
+balanced_acc,ADASYN - SMOTE-ENN,-4.9,-4.48
